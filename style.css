@@ -1,0 +1,80 @@
+.heading {
+    background-color: white;
+    padding: 10px;
+    margin: 0px;
+    font-size: 2rem;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+
+.container {
+    width: min(80vw, 80vh);
+    aspect-ratio: 1 / 1;
+
+    display: grid;
+    gap: 5px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.grid-item {
+    background-color: white;
+    border: 5px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.x-turn {
+    background-color: rgb(183, 207, 240);
+}
+
+.o-turn {
+    background-color: rgb(240, 207, 183);
+}
+
+.draw {
+    background-color: rgb(186, 229, 170);
+}
+
+img {
+    height: 90%; width: 90%;
+}
+
+.title-area {
+    display: flex;
+    gap: 20px;
+    height: 100px;
+    margin-bottom: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.restart {
+    font-size: 1.5rem;
+    border-radius: 5px;
+    padding: 12px;
+    background-color: rgb(217, 104, 206);
+}
+
+@media (max-width: 500px) {
+    .title-area {
+        flex-direction: column;
+        margin-top: 100px;
+        margin-bottom: 100px;
+    }
+
+    .container {
+        gap: 2px;
+    }
+
+    .grid-item {
+        border: 3px solid black;
+    }
+}
